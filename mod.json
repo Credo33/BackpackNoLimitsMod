@@ -1,0 +1,9 @@
+{
+  "name": "BackpackLimitsMod",
+  "version": "1.0.0",
+  "description": "Sets MaxInLobby / MaxInRaid for specific backpacks in globals.Configuration.RestrictionsInRaid",
+  "author": "Credo",
+  "dependencies": {},
+  "serverOnly": true,
+  "scripts": []
+}

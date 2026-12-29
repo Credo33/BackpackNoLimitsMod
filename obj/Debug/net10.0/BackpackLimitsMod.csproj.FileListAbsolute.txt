@@ -1,0 +1,13 @@
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\bin\Debug\net10.0\BackpackLimitsMod.deps.json
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\bin\Debug\net10.0\BackpackLimitsMod.dll
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\bin\Debug\net10.0\BackpackLimitsMod.pdb
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.csproj.AssemblyReference.cache
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.GeneratedMSBuildEditorConfig.editorconfig
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.AssemblyInfoInputs.cache
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.AssemblyInfo.cs
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.csproj.CoreCompileInputs.cache
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.dll
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\refint\BackpackLimitsMod.dll
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\BackpackLimitsMod.pdb
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\ref\BackpackLimitsMod.dll
+D:\Games\EscapeFromTarkov\dev\svm-csharp-4.1\svm-csharp-4.1\BackpackLimitsMod\obj\Debug\net10.0\Backpack.C63E0B18.Up2Date
